@@ -1,0 +1,145 @@
+.page {
+  max-width: 960px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+}
+
+.page-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 0.35rem;
+}
+
+.page-subtitle {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.stats-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-chip {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 0.83rem;
+  color: #4a5568;
+}
+
+.stat-chip strong {
+  color: #2b6cb0;
+  font-weight: 700;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #a0aec0;
+}
+
+.empty-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #718096;
+  margin-bottom: 0.4rem;
+}
+
+.empty-state p {
+  font-size: 0.88rem;
+}
+
+/* Favourite list */
+.fav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.fav-item {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  animation: slideIn 0.2s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fav-item-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fav-rank {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #a0aec0;
+  min-width: 24px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.student-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #2d3748;
+}
+
+.student-meta {
+  font-size: 0.8rem;
+  color: #718096;
+  margin-top: 2px;
+}
+
+.btn-remove {
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fed7d7;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.btn-remove:hover {
+  background: #fed7d7;
+}
